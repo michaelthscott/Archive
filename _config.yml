@@ -31,3 +31,5 @@ collections:
     output: true
   Themes:
     output: true
+  Categories:
+    output: true
