@@ -1,0 +1,14 @@
+---
+layout: page
+---
+<article class="theme">
+  {% if page.image %}
+    <img src="{{ page.image | relative_url }}" alt="{{ page.title }}" class="theme-image">
+  {% endif %}
+  <div class="theme-content">
+    {{ content }}
+  </div>
+  
+  {% include series-list.html collection=page.series %}
+  {% include prev-next.html collection=page.collection %}
+</article>

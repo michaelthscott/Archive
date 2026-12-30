@@ -1,0 +1,33 @@
+title: Archive
+description: A catalogue of works and themes
+author: Michael T. H. Scott
+theme: minima
+url: "https://archive.michaelthscott.org"
+baseurl: ""
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .jekyll-cache
+  - .sass-cache
+  - node_modules
+  - .git
+collections:
+  Earthquake-of-Lisbon:
+    output: true
+  Creative-Union:
+    output: true
+  Finite-Monadology:
+    output: true
+  Visual-Art:
+    output: true
+  Narratives:
+    output: true
+  Poetry:
+    output: true
+  Music:
+    output: true
+  Software:
+    output: true
+  Themes:
+    output: true
