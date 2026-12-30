@@ -1,2 +1,2 @@
 # Archive
-A catalogue of works arranged by major themes and additional categories
+A catalogue of works arranged by main themes and additional categories
