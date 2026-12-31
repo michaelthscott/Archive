@@ -1,6 +1,5 @@
 ---
 layout: default
-title: Archive
 ---
 # Main Themes
 
